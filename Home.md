@@ -24,11 +24,13 @@
  서버의 보안이 중요
 
 * 소켓 프로그래밍 동작과정
+
  서버: socket() -> bind() -> listen() -> accept() -> send() & recv() -> closesocket()
  
  클라이언트: socket() --> connect() -> send() & recv() -> closesocket()
 
  서버:accept() <-- 인터넷 -- 클라이언트:connect()
+
  서버:send() & recv() <-- 인터넷 --> 클라이언트:send() & recv()
 
 * 포트
